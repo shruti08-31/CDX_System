@@ -170,7 +170,7 @@ Supports CRUD operations for:
         └── Shipment Data
                               │
                               ▼
-                     Groq LLM (Llama 3.3 70B)
+                           Any LLM 
                               │
                               ▼
           Professional AI Explanations & Recommendations
